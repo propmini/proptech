@@ -1,0 +1,6 @@
+{
+  "name": "Re: Brief 재개발 브리핑",
+  "description": "궁금한 서울시 정비사업을 찾고, 내 상황에 맞는 쉬운 브리핑을 받아보세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
